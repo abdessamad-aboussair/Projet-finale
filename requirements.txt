@@ -1,0 +1,10 @@
+# Pour la version locale (sans Databricks)
+pandas>=1.5.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+numpy>=1.23.0
+
+# Pour Databricks (optionnel)
+# pyspark>=3.3.0
+# delta-spark>=2.2.0
+
